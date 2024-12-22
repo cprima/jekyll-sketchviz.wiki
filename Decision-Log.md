@@ -13,6 +13,7 @@
 1. **Generator Over Converter**: Decided to stick with a generator structure rather than switching to a converter, to retain flexibility over file paths and directory handling.
 2. **Path Management via Configuration**: Ensured user-configurable paths for input collections and output directories.
 3. **Site-wide CSS in Mind**: The plugin generates markup that integrates well with CSS best practices.
+4. **Tag Implementation**: name the tag `sketchviz` but also implement a _debug version.
 
 #### **Trade-offs**
 1. **Frontmatter Required in `.dot` Files**: Retained the Jekyll default of requiring frontmatter for files to be included in collections.
